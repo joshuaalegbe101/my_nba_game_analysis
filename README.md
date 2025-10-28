@@ -2,18 +2,18 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+Analyze the NBA play-by-play and build a stat sheet based off of it
 
 ## Description
-TODO - How have you solved the problem?
+Reading each play then using pattern matching to identify actions and building these into player stat dictionaries. After processing all plays, shooting percentages are computed and printed in a structured manner. Team totals are also included.
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+Install Python 3.9 to run the program
 
 ## Usage
-TODO - How does it work?
+Call the following command which will read the play-by-play text file
 ```
-./my_project argument1 argument2
+python my_nba_game_analysis
 ```
 
 ### The Core Team
